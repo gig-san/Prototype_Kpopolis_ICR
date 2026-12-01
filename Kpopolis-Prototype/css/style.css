@@ -1,4 +1,276 @@
-/* Zajednički stilovi svih stranica.
-   TODO: Dogovoriti boje, fontove, razmake, dugmad, navigaciju i footer.
-   Po potrebi dodati responsive stilove.
-*/
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap');
+:root {
+   
+--color-primary: #FDEF02;
+--color-secondary: #E6DFF2;
+--color-accent: #EED6DF;
+
+
+--color-background: #FFFFFF;
+--color-text: #000000;
+--color-surface: #F6F5F3;
+--color-muted: #737373;
+--color-border: #DDDDDD;
+
+
+--color-danger: #D9A0A6;
+--color-error-background: #F3DADC;
+--color-success: #C9DFD0;
+--color-warning: #F4E3BB;
+
+
+--color-status-available: #D5FFC4;
+--color-status-available-text: #176B27;
+
+--color-status-low-stock: #FFD5DC;
+--color-status-low-stock-text: #C50032;
+
+--color-status-unavailable: #EEEEEE;
+
+--color-status-new: #E8DCFF;
+--color-status-new-text: #6735BD;
+
+--color-status-sale: #FFF5A3;
+
+--font-family: 'Outfit', sans-serif;
+
+--font-size-small: 14px;
+--font-size-base: 16px;
+--font-size-large: 20px;
+--font-size-heading: 28px;
+--font-size-title: 36px;
+
+
+--radius-small: 8px;
+--radius-medium: 16px;
+--radius-large: 24px;
+--radius-full: 999px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: var(--font-family);
+    font-size: var(--font-size-base);
+    font-weight: 400;
+    background-color: var(--color-background);
+    color: var(--color-text);
+    line-height: 1.5;
+}
+
+h1 {
+    font-size: var(--font-size-title);
+    font-weight: 700;
+}
+
+h2 {
+    font-size: var(--font-size-heading);
+    font-weight: 600;
+}
+
+h3 {
+    font-size: var(--font-size-large);
+    font-weight: 600;
+}
+
+h1, h2, h3 {
+    line-height: 1.2;
+}
+
+p {
+    font-size: var(--font-size-base);
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+.btn {
+    font-size: var(--font-size-base);
+    font-weight: 500;
+    min-height: 44px;
+    padding: 12px 24px;
+    border-radius: var(--radius-full);
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+
+.btn-primary {
+    background-color: var(--color-primary);
+    color: var(--color-text);
+}
+
+
+.btn-danger {
+    background-color: var(--color-danger);
+    color: var(--color-text);
+}
+
+
+.btn-outline {
+    background-color: transparent;
+    color: var(--color-text);
+    border-color: var(--color-text);
+}
+
+.btn-primary:hover {
+    background-color: #E6D900;
+}
+
+.btn-danger:hover {
+    background-color: #C88B92;
+}
+
+.btn-outline:hover {
+    background-color: var(--color-surface);
+}
+
+.btn:focus-visible {
+    outline: 2px solid var(--color-text);
+    outline-offset: 3px;
+}
+
+/* Forms */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 16px;
+}
+
+.form-label {
+    font-size: var(--font-size-base);
+    font-weight: 500;
+}
+
+.form-control {
+    width: 100%;
+    min-height: 44px;
+    padding: 12px 16px;
+
+    background-color: var(--color-background);
+    color: var(--color-text);
+
+    border: 1px solid #AAAAAA;
+    border-radius: var(--radius-medium);
+
+    font-size: var(--font-size-base);
+
+    transition: border-color 0.2s ease;
+}
+
+.form-control::placeholder {
+    color: var(--color-muted);
+}
+
+.form-control:hover {
+    border-color: var(--color-text);
+}
+
+.form-control:focus {
+    outline: 2px solid var(--color-text);
+    outline-offset: 2px;
+    border-color: var(--color-text);
+}
+
+.form-control.is-invalid {
+    border-color: #A63D48;
+    background-color: var(--color-error-background);
+}
+
+.form-error {
+    font-size: var(--font-size-small);
+    color: #A63D48;
+}
+
+textarea.form-control {
+    min-height: 120px;
+    resize: vertical;
+}
+
+
+.alert {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 16px;
+    margin-bottom: 16px;
+
+    border-radius: var(--radius-medium);
+    color: var(--color-text);
+    font-size: var(--font-size-base);
+}
+
+.alert-success {
+    background-color: var(--color-success);
+}
+
+.alert-error {
+    background-color: var(--color-error-background);
+}
+
+.alert-warning {
+    background-color: var(--color-warning);
+}
+
+.alert-info {
+    background-color: var(--color-surface);
+}
+/* Product status badges */
+.status {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 2px 6px;
+    width: fit-content;
+    font-size: var(--font-size-small);
+    font-weight: 600;
+    line-height: 1.2;
+    border-radius: 6px;
+}
+
+.status-available {
+    background-color: var(--color-status-available);
+    color: var(--color-status-available-text);
+}
+
+.status-low-stock {
+    background-color: var(--color-status-low-stock);
+    color: var(--color-status-low-stock-text);
+}
+
+.status-unavailable {
+    background-color: var(--color-status-unavailable);
+    color: var(--color-muted);
+}
+
+.status-new {
+    background-color: var(--color-status-new);
+    color: var(--color-status-new-text);
+}
+
+.status-sale {
+    background-color: var(--color-status-sale);
+    color: var(--color-text);
+}
