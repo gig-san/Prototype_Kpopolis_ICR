@@ -1,25 +1,375 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="bs">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kpopolis | My Account</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/profile.css">
-</head>
-<body>
-    <header>
-        <!-- TODO: Logo i zajednička navigacija -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Kpopolis | Moj račun</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/profile.css" />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <div class="container header-top">
+        <a href="index.html" class="brand">
+          <img src="assets/images/logo.png" alt="Kpopolis logo" />
+          <span>Kpopolis</span>
+        </a>
+
+        <form class="header-search" action="index.html" method="get">
+          <input
+            type="search"
+            name="search"
+            class="form-control"
+            aria-label="Pretraži proizvode"
+            placeholder="Pronađi svoj sljedeći favorit..."
+          />
+
+          <button type="submit" class="search-button" aria-label="Pretraži">
+            <i data-lucide="search"></i>
+          </button>
+        </form>
+
+        <div class="header-actions">
+          <a href="profile.html" aria-current="page">
+            <i data-lucide="user-round"></i>
+            <span>Moj profil</span>
+          </a>
+
+          <a href="cart.html">
+            <i data-lucide="shopping-bag"></i>
+            <span>Korpa</span>
+          </a>
+        </div>
+      </div>
+
+      <nav class="navbar" aria-label="Glavna navigacija">
+        <div class="container nav-links">
+          <a href="index.html">Proizvodi</a>
+          <a href="custom-order.html">Personalizovane narudžbe</a>
+          <a href="about.html">O nama</a>
+        </div>
+      </nav>
     </header>
 
+    <!-- PROFILE -->
     <main>
-        <!-- TODO: Sadržaj stranice My Account -->
+      <section class="section">
+        <div class="container">
+          <!-- Pozdrav -->
+          <div class="profile-heading">
+            <h1>Hej, Mina! ♡</h1>
+            <p>Dobro došla u svoj mali K-pop kutak.</p>
+          </div>
+
+          <div class="profile-layout">
+            <!-- Bočna navigacija -->
+            <aside class="profile-sidebar">
+              <div class="profile-identity">
+                <div class="profile-avatar">
+                  <i data-lucide="user-round"></i>
+                </div>
+
+                <h3>Mina</h3>
+                <p>Kpopolis member</p>
+              </div>
+
+              <nav class="profile-navigation" aria-label="Korisnički račun">
+                <a href="#personal-info">
+                  <i data-lucide="user-round"></i>
+                  Moj račun
+                </a>
+
+                <a href="#orders">
+                  <i data-lucide="package"></i>
+                  Moje narudžbe
+                </a>
+
+                <a href="#addresses">
+                  <i data-lucide="map-pin"></i>
+                  Moje adrese
+                </a>
+
+                <a href="#loyalty">
+                  <i data-lucide="gift"></i>
+                  Moje pogodnosti
+                </a>
+
+                <a href="login.html" class="logout-link">
+                  <i data-lucide="log-out"></i>
+                  Odjavi se
+                </a>
+              </nav>
+            </aside>
+
+            <!-- Sadržaj korisničkog računa -->
+            <div class="profile-content">
+              <!-- Loyalty program -->
+              <section class="loyalty-card" id="loyalty">
+                <div class="profile-card-heading">
+                  <i data-lucide="gift"></i>
+                  <h2>Malo ljubavi za vjerne fanove!</h2>
+                </div>
+
+                <p>
+                  Tvoje prve dvije narudžbe su završene. Na sljedećoj te čeka
+                  popust!
+                </p>
+
+                <div class="loyalty-progress">
+                  <div class="loyalty-step completed">
+                    <div class="loyalty-circle">
+                      <i data-lucide="check"></i>
+                    </div>
+                    <span>1. narudžba</span>
+                  </div>
+
+                  <div class="loyalty-line"></div>
+
+                  <div class="loyalty-step completed">
+                    <div class="loyalty-circle">
+                      <i data-lucide="check"></i>
+                    </div>
+                    <span>2. narudžba</span>
+                  </div>
+
+                  <div class="loyalty-line"></div>
+
+                  <div class="loyalty-step">
+                    <div class="loyalty-circle">
+                      <i data-lucide="gift"></i>
+                    </div>
+                    <span>Popust!</span>
+                  </div>
+                </div>
+
+                <a href="index.html" class="btn btn-primary">
+                  Pronađi novi favorit
+                </a>
+              </section>
+
+              <!-- Lični podaci -->
+              <section class="profile-card" id="personal-info">
+                <div class="profile-card-heading">
+                  <h2>Moji podaci</h2>
+
+                  <button type="button" class="btn btn-outline">
+                    <i data-lucide="pencil"></i>
+                    Uredi
+                  </button>
+                </div>
+
+                <div class="personal-info-grid">
+                  <div class="info-item">
+                    <span>Ime</span>
+                    <p>Mina</p>
+                  </div>
+
+                  <div class="info-item">
+                    <span>Prezime</span>
+                    <p>Demo</p>
+                  </div>
+
+                  <div class="info-item">
+                    <span>E-mail</span>
+                    <p>mina@example.com</p>
+                  </div>
+
+                  <div class="info-item">
+                    <span>Telefon</span>
+                    <p>Nije unesen</p>
+                  </div>
+                </div>
+              </section>
+
+              <!-- Narudžbe -->
+              <section class="profile-card" id="orders">
+                <h2>Moje narudžbe</h2>
+
+                <p class="profile-description">
+                  Svi tvoji favoriti na jednom mjestu.
+                </p>
+
+                <div class="order-list">
+                  <details class="order-item">
+                    <summary class="order-summary">
+                      <div class="order-icon">
+                        <i data-lucide="package"></i>
+                      </div>
+
+                      <div class="order-info">
+                        <strong>#KP-003</strong>
+                        <span>30.11.2026.</span>
+                      </div>
+
+                      <strong>23,00 KM</strong>
+
+                      <span class="status status-new"> Poslano </span>
+
+                      <i data-lucide="chevron-down"></i>
+                    </summary>
+
+                    <div class="order-details">
+                      <p>K-pop ceker — 15,00 KM</p>
+                      <p>K-pop narukvica — 8,00 KM</p>
+
+                      <button type="button" class="btn btn-primary">
+                        Potvrdi prijem
+                      </button>
+                    </div>
+                  </details>
+
+                  <details class="order-item">
+                    <summary class="order-summary">
+                      <div class="order-icon">
+                        <i data-lucide="package-check"></i>
+                      </div>
+
+                      <div class="order-info">
+                        <strong>#KP-002</strong>
+                        <span>20.11.2026.</span>
+                      </div>
+
+                      <strong>15,00 KM</strong>
+
+                      <span class="status status-available"> Preuzeto </span>
+
+                      <i data-lucide="chevron-down"></i>
+                    </summary>
+
+                    <div class="order-details">
+                      <p>K-pop ceker — 15,00 KM</p>
+                    </div>
+                  </details>
+
+                  <details class="order-item">
+                    <summary class="order-summary">
+                      <div class="order-icon">
+                        <i data-lucide="package-check"></i>
+                      </div>
+
+                      <div class="order-info">
+                        <strong>#KP-001</strong>
+                        <span>10.11.2026.</span>
+                      </div>
+
+                      <strong>8,00 KM</strong>
+
+                      <span class="status status-available"> Preuzeto </span>
+
+                      <i data-lucide="chevron-down"></i>
+                    </summary>
+
+                    <div class="order-details">
+                      <p>K-pop narukvica — 8,00 KM</p>
+                    </div>
+                  </details>
+                </div>
+              </section>
+
+              <!-- Adrese -->
+              <section class="profile-card" id="addresses">
+                <div class="profile-card-heading">
+                  <h2>Moje adrese</h2>
+
+                  <button type="button" class="btn btn-outline">
+                    <i data-lucide="plus"></i>
+                    Dodaj adresu
+                  </button>
+                </div>
+
+                <div class="address-card">
+                  <i data-lucide="map-pin"></i>
+
+                  <div class="address-info">
+                    <h3>Kućna adresa</h3>
+                    <p>Mina Demo</p>
+                    <p>Primjer ulice 10</p>
+                    <p>71000 Sarajevo</p>
+                    <p>Bosna i Hercegovina</p>
+
+                    <span class="status status-available"> Zadana adresa </span>
+                  </div>
+
+                  <button type="button" class="btn btn-outline address-edit">
+                    <i data-lucide="pencil"></i>
+                    Uredi
+                  </button>
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
 
-    <footer>
-        <!-- TODO: Zajednički footer -->
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-content">
+        <div class="footer-column">
+          <a href="index.html" class="brand">
+            <img src="assets/images/logo.png" alt="Kpopolis logo" />
+            <span>Kpopolis</span>
+          </a>
+
+          <h3>Malo mercha, puno ljubavi.</h3>
+
+          <p>
+            Za one koji imaju omiljenu pjesmu za svako raspoloženje i nikad
+            dovoljno fotokartica.
+          </p>
+        </div>
+
+        <div class="footer-column">
+          <h3>Pronađi svoj put!</h3>
+
+          <a href="index.html">Proizvodi</a>
+          <a href="custom-order.html">Personalizovane narudžbe</a>
+          <a href="about.html">O nama</a>
+          <a href="profile.html">Moj profil</a>
+          <a href="cart.html">Korpa</a>
+        </div>
+
+        <div class="footer-column">
+          <h3>Tu smo za tebe!</h3>
+
+          <p class="footer-info">
+            <i data-lucide="map-pin"></i>
+            Iz Sarajeva, s ljubavlju.
+          </p>
+
+          <p class="footer-info">
+            <i data-lucide="truck"></i>
+            Dostava u BiH i Crnu Goru
+          </p>
+
+          <h3 class="social-title">Vidimo se na feedu!</h3>
+
+          <div class="social-links">
+            <a href="#" aria-label="Instagram">
+              <i data-lucide="instagram"></i>
+            </a>
+
+            <a href="#" aria-label="Facebook">
+              <i data-lucide="facebook"></i>
+            </a>
+
+            <a href="#" aria-label="TikTok">
+              <i data-lucide="music-2"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>© 2026 Kpopolis Stvoreno za fanove, s ljubavlju. ♡</p>
+      </div>
     </footer>
 
+    <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
     <script src="js/main.js"></script>
-</body>
+  </body>
 </html>

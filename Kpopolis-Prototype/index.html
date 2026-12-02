@@ -1,132 +1,265 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="bs">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kpopolis | Home</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/home.css">
-</head>
-<body>
-    <header>
-        
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Kpopolis | Proizvodi</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/home.css" />
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="container header-top">
+        <a href="index.html" class="brand">
+          <img src="assets/images/logo.png" alt="Kpopolis logo" />
+          <span>Kpopolis</span>
+        </a>
+
+        <form class="header-search" action="index.html" method="get">
+          <input
+            type="search"
+            name="search"
+            class="form-control"
+            aria-label="Pretraži proizvode"
+            placeholder="Pronađi svoj sljedeći favorit..."
+          />
+
+          <button type="submit" class="search-button" aria-label="Pretraži">
+            <i data-lucide="search"></i>
+          </button>
+        </form>
+
+        <!-- Korisničke akcije -->
+        <div class="header-actions">
+          <a href="profile.html">
+            <i data-lucide="user-round"></i>
+            <span>Moj profil</span>
+          </a>
+
+          <a href="cart.html">
+            <i data-lucide="shopping-bag"></i>
+            <span>Korpa</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Navigacija -->
+      <nav class="navbar" aria-label="Glavna navigacija">
+        <div class="container nav-links">
+          <a href="index.html" aria-current="page"> Proizvodi </a>
+
+          <a href="custom-order.html"> Personalizovane narudžbe </a>
+
+          <a href="about.html"> O nama </a>
+        </div>
+      </nav>
     </header>
 
     <main>
-        <main>
-    <h1>Dobro došli u Kpopolis!</h1>
+      <section class="section catalog">
+        <div class="container">
+          <div class="catalog-heading">
+            <h1>Pronađi svoje favorite! ✧</h1>
+            <p>Jer omiljene muzike i mercha nikad dosta.</p>
+          </div>
 
-    <h2>Najnovija kolekcija</h2>
+          <div class="product-grid">
+            <!-- CEKER -->
+            <article class="product-card">
+              <a href="product-details.html" class="product-image">
+                <img
+                  src="assets/images/tote-bag.jpg"
+                  class="image-primary"
+                  alt="K-pop ceker"
+                />
 
-    <h3>Fotokartice</h3>
+                <img
+                  src="assets/images/tote-bag-hover.jpg"
+                  class="image-hover"
+                  alt="Ceker u upotrebi"
+                />
+              </a>
 
-    <p>Pronađi proizvode svojih omiljenih izvođača.</p>
+              <div class="product-info">
+                <span class="status status-new"> Novo u ponudi </span>
 
-    <main>
-    <h1>Testiranje dugmadi</h1>
+                <a href="product-details.html">
+                  <h3>K-pop ceker</h3>
+                </a>
 
-    <button class="btn btn-primary">
-        Dodaj u korpu
-    </button>
+                <p class="product-price">15,00 KM</p>
 
-    <button class="btn btn-danger">
-        Izbriši račun
-    </button>
+                <button class="btn btn-primary">Dodaj u korpu</button>
+              </div>
+            </article>
 
-    <button class="btn btn-outline">
-        Odustani
-    </button>
+            <!-- NARUKVICA -->
+            <article class="product-card">
+              <a href="product-details.html" class="product-image">
+                <img
+                  src="assets/images/brecelete.jpg"
+                  class="image-primary"
+                  alt="K-pop narukvica"
+                />
 
-    <button class="btn btn-outline">
-        Obavijesti me
-    </button>
+                <img
+                  src="assets/images/brecelet-w.jpeg"
+                  class="image-hover"
+                  alt="Narukvica na ruci"
+                />
+              </a>
 
-    <h1>Testiranje forme</h1>
+              <div class="product-info">
+                <span class="status status-low-stock"> Još samo 2 </span>
 
-<div class="form-group">
-    <label class="form-label" for="name">
-        Ime i prezime
-    </label>
+                <a href="product-details.html">
+                  <h3>K-pop narukvica</h3>
+                </a>
 
-    <input
-        class="form-control"
-        type="text"
-        id="name"
-        placeholder="Unesi ime i prezime">
-</div>
+                <p class="product-price">8,00 KM</p>
 
-<div class="form-group">
-    <label class="form-label" for="email">
-        E-mail adresa
-    </label>
+                <button class="btn btn-primary">Dodaj u korpu</button>
+              </div>
+            </article>
 
-    <input
-        class="form-control"
-        type="email"
-        id="email"
-        placeholder="Unesi e-mail adresu">
-</div>
+            <!-- PRIVJESAK -->
+            <article class="product-card">
+              <a href="product-details.html" class="product-image">
+                <img
+                  src="assets/images/keychain.jpg"
+                  class="image-primary"
+                  alt="K-pop privjesak"
+                />
 
-<div class="form-group">
-    <label class="form-label" for="description">
-        Opis zahtjeva
-    </label>
+                <img
+                  src="assets/images/keychain-w.jpg"
+                  class="image-hover"
+                  alt="Privjesak u upotrebi"
+                />
+              </a>
 
-    <textarea
-        class="form-control"
-        id="description"
-        placeholder="Opiši željeni proizvod"></textarea>
-</div>
+              <div class="product-info">
+                <span class="status status-unavailable">
+                  Trenutno nedostupno
+                </span>
 
-<button class="btn btn-primary">
-    Potvrdi
-</button>
+                <a href="product-details.html">
+                  <h3>K-pop privjesak</h3>
+                </a>
 
-<button class="btn btn-outline">
-    Odustani
-</button>
+                <p class="product-price">6,00 KM</p>
 
-<h1>Testiranje obavještenja</h1>
+                <button class="btn btn-outline">
+                  <i data-lucide="bell"></i>
+                  Obavijesti me
+                </button>
+              </div>
+            </article>
 
-<div class="alert alert-success">
-    Proizvod je uspješno dodan u korpu.
-</div>
+            <!-- FOTOKARTICA -->
+            <article class="product-card">
+              <a href="product-details.html" class="product-image">
+                <img
+                  src="assets/images/photocard.jpg"
+                  class="image-primary"
+                  alt="K-pop fotokartica"
+                />
 
-<div class="alert alert-error">
-    Uneseni podaci nisu ispravni.
-</div>
+                <img
+                  src="assets/images/photocard-w.jpg"
+                  class="image-hover"
+                  alt="Fotokartica u upotrebi"
+                />
+              </a>
 
-<div class="alert alert-warning">
-    Preostala su još samo 2 proizvoda.
-</div>
+              <div class="product-info">
+                <span class="status status-available"> Na stanju </span>
 
-<div class="alert alert-info">
-    Tvoja narudžba je trenutno u obradi.
-</div>
+                <a href="product-details.html">
+                  <h3>K-pop fotokartica</h3>
+                </a>
 
-<h2>Dostupnost proizvoda</h2>
+                <p class="product-price">5,00 KM</p>
 
-<p class="status status-available">
-    Dostupno na stanju
-</p>
+                <button class="btn btn-primary">Dodaj u korpu</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
 
-<p class="status status-unavailable">
-    Trenutno nedostupno
-</p>
+    <footer class="footer">
+      <div class="container footer-content">
+        <!-- O Kpopolisu -->
+        <div class="footer-column">
+          <a href="index.html" class="brand">
+            <img src="assets/images/logo.png" alt="Kpopolis logo" />
+            <span>Kpopolis</span>
+          </a>
 
-<p class="status status-low-stock">
-    Još samo 2 proizvoda
-</p>
+          <h3>Malo mercha, puno ljubavi.</h3>
 
-<button class="btn btn-outline">
-    Obavijesti me
-</button>
-</main>
+          <p>
+            Za one koji imaju omiljenu pjesmu za svako raspoloženje i nikad
+            dovoljno fotokartica.
+          </p>
+        </div>
 
-    <footer>
-       
+        <div class="footer-column">
+          <h3>Pronađi svoj put!</h3>
+
+          <a href="index.html">Proizvodi</a>
+
+          <a href="custom-order.html"> Personalizovane narudžbe </a>
+
+          <a href="about.html">O nama</a>
+
+          <a href="profile.html">Moj profil</a>
+
+          <a href="cart.html">Korpa</a>
+        </div>
+
+        <div class="footer-column">
+          <h3>Tu smo za tebe!</h3>
+
+          <p class="footer-info">
+            <i data-lucide="map-pin"></i>
+            Iz Sarajeva
+          </p>
+
+          <p class="footer-info">
+            <i data-lucide="truck"></i>
+            Dostava u BiH i Crnu Goru
+          </p>
+
+          <h3 class="social-title">Vidimo se na feedu!</h3>
+
+          <div class="social-links">
+            <a href="#" aria-label="Instagram">
+              <i data-lucide="instagram"></i>
+            </a>
+
+            <a href="#" aria-label="Facebook">
+              <i data-lucide="facebook"></i>
+            </a>
+
+            <a href="#" aria-label="TikTok">
+              <i data-lucide="music-2"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>© 2026 Kpopolis. Stvoreno za fanove, s ljubavlju. ♡</p>
+      </div>
     </footer>
 
+    <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
     <script src="js/main.js"></script>
-</body>
+  </body>
 </html>

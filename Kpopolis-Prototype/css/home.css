@@ -1,1 +1,133 @@
-/* Stilovi specifični za stranicu Home. */
+.catalog-heading {
+  margin-bottom: var(--spacing-xl);
+}
+
+.catalog-heading h1 {
+  margin-bottom: var(--spacing-sm);
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: var(--spacing-lg);
+  row-gap: var(--spacing-2xl);
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+/* ========================================
+   PRODUCT IMAGES
+======================================== */
+
+.product-image {
+  position: relative;
+  display: block;
+
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+
+  border-radius: var(--radius-medium);
+  background-color: var(--color-surface);
+}
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Hover photograph */
+
+.image-hover {
+  position: absolute;
+  inset: 0;
+
+  opacity: 0;
+  transition: opacity 0.35s ease;
+}
+
+@media (hover: hover) {
+  .product-image:hover .image-hover {
+    opacity: 1;
+  }
+}
+
+.product-image:focus-visible .image-hover {
+  opacity: 1;
+}
+
+/* ========================================
+   PRODUCT INFORMATION
+======================================== */
+
+.product-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  flex: 1;
+  gap: var(--spacing-sm);
+}
+
+.product-info h3 {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.product-info a:hover {
+  text-decoration: underline;
+}
+
+.product-price {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.product-info .btn {
+  width: 100%;
+  margin-top: auto;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 1024px) {
+  .product-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--spacing-md);
+  }
+
+  .product-info h3 {
+    font-size: 16px;
+  }
+
+  .product-info .btn {
+    font-size: 14px;
+    padding: 10px 12px;
+  }
+}
+
+@media (max-width: 360px) {
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .image-hover {
+    transition: none;
+  }
+}

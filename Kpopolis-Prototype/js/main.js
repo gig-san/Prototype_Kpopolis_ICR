@@ -1,1 +1,1 @@
-// Zajedničke JavaScript funkcionalnosti svih stranica.
+lucide.createIcons();
