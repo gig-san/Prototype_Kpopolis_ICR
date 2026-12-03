@@ -32,7 +32,6 @@
           </button>
         </form>
 
-        <!-- Korisničke akcije -->
         <div class="header-actions">
           <a href="login.html">
             <i data-lucide="user-round"></i>
@@ -56,6 +55,74 @@
       </nav>
     </header>
 
+    <section class="catalog-filters">
+      <div class="container">
+        <details class="filter-dropdown">
+          <summary class="btn btn-outline filter-toggle">
+            <i data-lucide="sliders-horizontal"></i>
+            Filteri
+            <i data-lucide="chevron-down" class="filter-arrow"></i>
+          </summary>
+
+          <div class="filter-panel">
+            <div class="filters-grid">
+              <div class="filter-group">
+                <label for="category-filter" class="form-label">
+                  Vrsta proizvoda
+                </label>
+
+                <select id="category-filter" class="form-control">
+                  <option value="all">Svi proizvodi</option>
+                  <option value="tote-bag">Cekeri</option>
+                  <option value="bracelet">Narukvice</option>
+                  <option value="keychain">Privjesci</option>
+                  <option value="photocard">Fotokartice</option>
+                  <option value="badge">Bedževi</option>
+                  <option value="sticker">Stikeri</option>
+                </select>
+              </div>
+
+              <div class="filter-group">
+                <label for="band-filter" class="form-label">
+                  Izvođač / K-pop grupa
+                </label>
+
+                <select id="band-filter" class="form-control">
+                  <option value="all">Svi izvođači</option>
+                  <option value="bts">BTS</option>
+                  <option value="stray-kids">Stray Kids</option>
+                  <option value="twice">TWICE</option>
+                  <option value="blackpink">BLACKPINK</option>
+                  <option value="ateez">ATEEZ</option>
+                  <option value="seventeen">SEVENTEEN</option>
+                  <option value="enhypen">ENHYPEN</option>
+                  <option value="txt">TXT</option>
+                </select>
+              </div>
+
+              <!-- CIJENA -->
+              <div class="filter-group">
+                <label for="price-filter" class="form-label"> Cijena </label>
+
+                <select id="price-filter" class="form-control">
+                  <option value="all">Sve cijene</option>
+                  <option value="under10">Ispod 10 KM</option>
+                  <option value="10to20">10 - 20 KM</option>
+                  <option value="over20">Preko 20 KM</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="filter-actions">
+              <button type="button" id="reset-filters" class="reset-filters">
+                Poništi filtere
+              </button>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+
     <main>
       <section class="section catalog">
         <div class="container">
@@ -63,9 +130,16 @@
             <h1>Pronađi svoje favorite! ✧</h1>
             <p>Jer omiljene muzike i mercha nikad dosta.</p>
           </div>
-
+          <p id="results-count" class="results-count" aria-live="polite">
+            Broj rezultata: 4
+          </p>
           <div class="product-grid">
-            <article class="product-card">
+            <article
+              cclass="product-card"
+              data-category="tote-bag"
+              data-band="bts"
+              data-price="15"
+            >
               <a href="product-details.html" class="product-image">
                 <img
                   src="assets/images/tote-bag.jpg"
@@ -93,7 +167,12 @@
               </div>
             </article>
 
-            <article class="product-card">
+            <article
+              class="product-card"
+              data-category="bracelet"
+              data-band="stray-kids"
+              data-price="8"
+            >
               <a href="product-details.html" class="product-image">
                 <img
                   src="assets/images/brecelete.jpg"
@@ -121,7 +200,12 @@
               </div>
             </article>
 
-            <article class="product-card">
+            <article
+              class="product-card"
+              data-category="keychain"
+              data-band="twice"
+              data-price="6"
+            >
               <a href="product-details.html" class="product-image">
                 <img
                   src="assets/images/keychain.jpg"
@@ -154,7 +238,12 @@
               </div>
             </article>
 
-            <article class="product-card">
+            <article
+              class="product-card"
+              data-category="photocard"
+              data-band="bts"
+              data-price="5"
+            >
               <a href="product-details.html" class="product-image">
                 <img
                   src="assets/images/photocard.jpg"
@@ -181,6 +270,13 @@
                 <button class="btn btn-primary">Dodaj u korpu</button>
               </div>
             </article>
+          </div>
+          <div id="empty-results" class="empty-results" hidden>
+            <i data-lucide="search-x"></i>
+
+            <h3>Nismo pronašli proizvode.</h3>
+
+            <p>Pokušaj odabrati drugačije filtere.</p>
           </div>
         </div>
       </section>
@@ -254,5 +350,6 @@
 
     <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
     <script src="js/main.js"></script>
+    <script src="js/filters.js"></script>
   </body>
 </html>
