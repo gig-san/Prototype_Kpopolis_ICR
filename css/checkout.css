@@ -647,6 +647,28 @@
   margin: var(--spacing-xl) 0;
 }
 
+.cancel-order {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-xl);
+  text-align: center;
+}
+
+.btn-cancel-order {
+  background-color: var(--color-accent);
+  color: var(--color-text);
+}
+
+.btn-cancel-order:hover {
+  background-color: #e2bdcc;
+}
+
+.cancel-order p {
+  font-size: var(--font-size-small);
+  color: var(--color-muted);
+}
 @media (max-width: 900px) {
   .order-result-layout {
     grid-template-columns: 1fr;
