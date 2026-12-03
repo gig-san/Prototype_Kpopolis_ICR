@@ -1,29 +1,21 @@
 @import url("https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap");
 
-/* ========================================
-   1. CSS VARIABLES
-======================================== */
-
 :root {
-  /* Brand colors */
   --color-primary: #fdef02;
   --color-secondary: #e6dff2;
   --color-accent: #eed6df;
 
-  /* Neutral colors */
   --color-background: #ffffff;
   --color-text: #000000;
   --color-surface: #f6f5f3;
   --color-muted: #737373;
   --color-border: #dddddd;
 
-  /* Semantic colors */
   --color-danger: #d9a0a6;
   --color-error-background: #f3dadc;
   --color-success: #c9dfd0;
   --color-warning: #f4e3bb;
 
-  /* Status colors */
   --color-status-available: #d5ffc4;
   --color-status-available-text: #176b27;
 
@@ -37,7 +29,6 @@
 
   --color-status-sale: #fff5a3;
 
-  /* Typography */
   --font-family: "Outfit", sans-serif;
 
   --font-size-small: 14px;
@@ -46,13 +37,11 @@
   --font-size-heading: 28px;
   --font-size-title: 36px;
 
-  /* Border radius */
   --radius-small: 8px;
   --radius-medium: 16px;
   --radius-large: 24px;
   --radius-full: 999px;
 
-  /* Spacing */
   --spacing-xs: 4px;
   --spacing-sm: 8px;
   --spacing-md: 16px;
@@ -61,10 +50,6 @@
   --spacing-2xl: 48px;
   --spacing-3xl: 64px;
 }
-
-/* ========================================
-   2. RESET & BASE STYLES
-======================================== */
 
 *,
 *::before,
@@ -115,10 +100,6 @@ button:focus-visible {
   outline-offset: 3px;
 }
 
-/* ========================================
-   3. TYPOGRAPHY
-======================================== */
-
 h1 {
   font-size: var(--font-size-title);
   font-weight: 700;
@@ -143,10 +124,6 @@ h3 {
 p {
   font-size: var(--font-size-base);
 }
-
-/* ========================================
-   4. LAYOUT & CONTAINERS
-======================================== */
 
 .container {
   width: 100%;
@@ -177,10 +154,6 @@ p {
   gap: var(--spacing-sm);
 }
 
-/* ========================================
-   5. BUTTONS
-======================================== */
-
 .btn {
   display: inline-flex;
   align-items: center;
@@ -200,8 +173,6 @@ p {
   transition: background-color 0.2s ease;
 }
 
-/* Primary button */
-
 .btn-primary {
   background-color: var(--color-primary);
   color: var(--color-text);
@@ -210,8 +181,6 @@ p {
 .btn-primary:hover {
   background-color: #e6d900;
 }
-
-/* Danger button */
 
 .btn-danger {
   background-color: var(--color-danger);
@@ -222,8 +191,6 @@ p {
   background-color: #c88b92;
 }
 
-/* Outline button */
-
 .btn-outline {
   background-color: transparent;
   color: var(--color-text);
@@ -233,10 +200,6 @@ p {
 .btn-outline:hover {
   background-color: var(--color-surface);
 }
-
-/* ========================================
-   6. FORMS
-======================================== */
 
 .form-group {
   display: flex;
@@ -295,43 +258,6 @@ textarea.form-control {
   resize: vertical;
 }
 
-/* ========================================
-   7. NOTIFICATIONS
-======================================== */
-
-.alert {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-
-  padding: var(--spacing-md);
-  margin-bottom: var(--spacing-md);
-
-  border-radius: var(--radius-medium);
-  color: var(--color-text);
-  font-size: var(--font-size-base);
-}
-
-.alert-success {
-  background-color: var(--color-success);
-}
-
-.alert-error {
-  background-color: var(--color-error-background);
-}
-
-.alert-warning {
-  background-color: var(--color-warning);
-}
-
-.alert-info {
-  background-color: var(--color-surface);
-}
-
-/* ========================================
-   8. PRODUCT STATUS BADGES
-======================================== */
-
 .status {
   display: inline-flex;
   align-items: center;
@@ -372,10 +298,6 @@ textarea.form-control {
   color: var(--color-text);
 }
 
-/* ========================================
-   9. HEADER
-======================================== */
-
 .header {
   background-color: var(--color-secondary);
   padding-bottom: var(--spacing-md);
@@ -392,8 +314,6 @@ textarea.form-control {
   padding-bottom: var(--spacing-lg);
 }
 
-/* Brand */
-
 .brand {
   display: flex;
   align-items: center;
@@ -409,8 +329,6 @@ textarea.form-control {
   height: 64px;
   object-fit: contain;
 }
-
-/* Search bar */
 
 .header-search {
   position: relative;
@@ -453,8 +371,6 @@ textarea.form-control {
   background-color: var(--color-secondary);
 }
 
-/* Profile & cart */
-
 .header-actions {
   display: flex;
   align-items: center;
@@ -474,10 +390,6 @@ textarea.form-control {
 .header-actions a:hover {
   text-decoration: underline;
 }
-
-/* ========================================
-   10. NAVIGATION
-======================================== */
 
 .navbar {
   background-color: transparent;
@@ -517,10 +429,6 @@ textarea.form-control {
   background-color: var(--color-primary);
 }
 
-/* ========================================
-   11. ICONS
-======================================== */
-
 .lucide {
   width: 20px;
   height: 20px;
@@ -547,10 +455,6 @@ textarea.form-control {
   width: 22px;
   height: 22px;
 }
-
-/* ========================================
-   12. FOOTER
-======================================== */
 
 .footer {
   background-color: var(--color-secondary);
@@ -594,8 +498,6 @@ textarea.form-control {
   text-decoration: underline;
 }
 
-/* Contact information */
-
 .footer-info {
   display: flex;
   align-items: center;
@@ -606,8 +508,6 @@ textarea.form-control {
   width: 18px;
   height: 18px;
 }
-
-/* Social media */
 
 .social-title {
   margin-top: var(--spacing-md);
@@ -642,8 +542,6 @@ textarea.form-control {
   height: 20px;
 }
 
-/* Footer bottom */
-
 .footer-bottom {
   margin-top: var(--spacing-xl);
   padding-top: var(--spacing-md);
@@ -657,13 +555,7 @@ textarea.form-control {
   font-size: var(--font-size-small);
 }
 
-/* ========================================
-   13. RESPONSIVE DESIGN
-======================================== */
-
 @media (max-width: 768px) {
-  /* Layout */
-
   .container {
     padding-left: var(--spacing-md);
     padding-right: var(--spacing-md);
@@ -676,8 +568,6 @@ textarea.form-control {
   .form-container {
     padding: var(--spacing-md);
   }
-
-  /* Header */
 
   .header-top {
     flex-wrap: wrap;
@@ -702,8 +592,6 @@ textarea.form-control {
     width: 48px;
     height: 48px;
   }
-
-  /* Navigation */
 
   .navbar {
     padding: 0 var(--spacing-md);

@@ -1,0 +1,564 @@
+<!doctype html>
+<html lang="bs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Kpopolis | Administracija</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/admin.css" />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="admin-header">
+      <div class="container admin-header-content">
+        <div class="admin-brand">
+          <a href="index.html" class="brand">
+            <img src="assets/images/logo.png" alt="Kpopolis logo" />
+            <span>Kpopolis</span>
+          </a>
+
+          <span class="admin-label">Administracija</span>
+        </div>
+
+        <div class="admin-account">
+          <i data-lucide="shield-check"></i>
+          Administrator
+        </div>
+      </div>
+    </header>
+
+    <main class="container admin-layout">
+      <!-- BOČNA NAVIGACIJA -->
+      <aside class="admin-sidebar">
+        <p class="sidebar-label">UPRAVLJANJE</p>
+
+        <nav class="admin-navigation">
+          <a href="#dashboard">
+            <i data-lucide="layout-dashboard"></i>
+            Pregled
+          </a>
+
+          <a href="#orders">
+            <i data-lucide="package"></i>
+            Narudžbe
+          </a>
+
+          <a href="#products">
+            <i data-lucide="shopping-bag"></i>
+            Proizvodi
+          </a>
+
+          <hr />
+
+          <a href="index.html">
+            <i data-lucide="external-link"></i>
+            Otvori trgovinu
+          </a>
+
+          <a href="login.html">
+            <i data-lucide="log-out"></i>
+            Odjavi se
+          </a>
+        </nav>
+      </aside>
+
+      <!-- GLAVNI SADRŽAJ -->
+      <div class="admin-content">
+        <!-- STATISTIKA -->
+        <section id="dashboard">
+          <div class="admin-heading">
+            <h1>Hej, admin! ✦</h1>
+            <p>Tvoj mali poslovni K-pop svijet.</p>
+          </div>
+
+          <div class="admin-stats">
+            <div class="stat-card stat-purple">
+              <i data-lucide="package"></i>
+              <strong>4</strong>
+              <p>Ukupno narudžbi</p>
+            </div>
+
+            <div class="stat-card stat-yellow">
+              <i data-lucide="clock"></i>
+              <strong>1</strong>
+              <p>Nove narudžbe</p>
+            </div>
+
+            <div class="stat-card stat-green">
+              <i data-lucide="shopping-bag"></i>
+              <strong>4</strong>
+              <p>Proizvoda u katalogu</p>
+            </div>
+
+            <div class="stat-card stat-pink">
+              <i data-lucide="package-x"></i>
+              <strong>1</strong>
+              <p>Rasprodan proizvod</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- NARUDŽBE -->
+        <section class="admin-section" id="orders">
+          <div class="admin-section-heading">
+            <div>
+              <h2>Narudžbe</h2>
+              <p>Pregled svih narudžbi kupaca.</p>
+            </div>
+          </div>
+
+          <div class="table-wrapper">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>Broj narudžbe</th>
+                  <th>Kupac</th>
+                  <th>Datum</th>
+                  <th>Ukupno</th>
+                  <th>Status</th>
+                  <th>Detalji</th>
+                </tr>
+              </thead>
+
+              <tbody>
+                <tr>
+                  <td>#KP-004</td>
+                  <td>Lejla D.</td>
+                  <td>02.12.2026.</td>
+                  <td>20,00 KM</td>
+                  <td>
+                    <span class="status order-pending"> Naručeno </span>
+                  </td>
+                  <td>
+                    <details class="order-preview">
+                      <summary>Pregledaj</summary>
+                      <p>K-pop ceker – 15 KM</p>
+                      <p>Fotokartica – 5 KM</p>
+
+                      <label for="order-status">Promijeni status</label>
+
+                      <select id="order-status" class="form-control">
+                        <option>Naručeno</option>
+                        <option>Potvrđeno</option>
+                        <option>Poslano</option>
+                        <option>Preuzeto</option>
+                      </select>
+                    </details>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>#KP-003</td>
+                  <td>Mina D.</td>
+                  <td>30.11.2026.</td>
+                  <td>23,00 KM</td>
+                  <td>
+                    <span class="status status-new">Poslano</span>
+                  </td>
+                  <td>
+                    <details class="order-preview">
+                      <summary>Pregledaj</summary>
+                      <p>K-pop ceker – 15 KM</p>
+                      <p>Narukvica – 8 KM</p>
+                    </details>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>#KP-002</td>
+                  <td>Mina D.</td>
+                  <td>20.11.2026.</td>
+                  <td>15,00 KM</td>
+                  <td>
+                    <span class="status status-available">Preuzeto</span>
+                  </td>
+                  <td>
+                    <details class="order-preview">
+                      <summary>Pregledaj</summary>
+                      <p>K-pop ceker – 15 KM</p>
+                    </details>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>#KP-001</td>
+                  <td>Mina D.</td>
+                  <td>10.11.2026.</td>
+                  <td>8,00 KM</td>
+                  <td>
+                    <span class="status status-available">Preuzeto</span>
+                  </td>
+                  <td>
+                    <details class="order-preview">
+                      <summary>Pregledaj</summary>
+                      <p>Narukvica – 8 KM</p>
+                    </details>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- PROIZVODI -->
+        <section class="admin-section" id="products">
+          <div class="admin-section-heading">
+            <div>
+              <h2>Proizvodi</h2>
+              <p>Upravljaj proizvodima u katalogu.</p>
+            </div>
+
+            <button type="button" class="btn btn-primary" id="add-product">
+              <i data-lucide="plus"></i>
+              Dodaj proizvod
+            </button>
+          </div>
+
+          <p id="admin-feedback" role="status"></p>
+
+          <div class="table-wrapper">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>Proizvod</th>
+                  <th>Kategorija</th>
+                  <th>Cijena</th>
+                  <th>Zaliha</th>
+                  <th>Status</th>
+                  <th>Akcije</th>
+                </tr>
+              </thead>
+
+              <tbody>
+                <!-- CEKER -->
+                <tr>
+                  <td>
+                    <div class="admin-product">
+                      <img src="assets/images/tote-bag.jpg" alt="K-pop ceker" />
+                      <span>K-pop ceker</span>
+                    </div>
+                  </td>
+
+                  <td>Cekeri</td>
+                  <td>15,00 KM</td>
+                  <td>12</td>
+
+                  <td>
+                    <span class="status status-available"> Na stanju </span>
+                  </td>
+
+                  <td>
+                    <button
+                      type="button"
+                      class="btn btn-outline edit-product"
+                      data-name="K-pop ceker"
+                      data-category="Cekeri"
+                      data-price="15"
+                      data-stock="12"
+                    >
+                      <i data-lucide="pencil"></i>
+                      Uredi
+                    </button>
+                  </td>
+                </tr>
+
+                <!-- NARUKVICA -->
+                <tr>
+                  <td>
+                    <div class="admin-product">
+                      <img
+                        src="assets/images/brecelete.jpg"
+                        alt="K-pop narukvica"
+                      />
+                      <span>K-pop narukvica</span>
+                    </div>
+                  </td>
+
+                  <td>Narukvice</td>
+                  <td>8,00 KM</td>
+                  <td>2</td>
+
+                  <td>
+                    <span class="status status-low-stock"> Mala zaliha </span>
+                  </td>
+
+                  <td>
+                    <button
+                      type="button"
+                      class="btn btn-outline edit-product"
+                      data-name="K-pop narukvica"
+                      data-category="Narukvice"
+                      data-price="8"
+                      data-stock="2"
+                    >
+                      <i data-lucide="pencil"></i>
+                      Uredi
+                    </button>
+                  </td>
+                </tr>
+
+                <!-- PRIVJESAK -->
+                <tr>
+                  <td>
+                    <div class="admin-product">
+                      <img
+                        src="assets/images/keychain.jpg"
+                        alt="K-pop privjesak"
+                      />
+                      <span>K-pop privjesak</span>
+                    </div>
+                  </td>
+
+                  <td>Privjesci</td>
+                  <td>6,00 KM</td>
+                  <td>0</td>
+
+                  <td>
+                    <span class="status status-unavailable"> Rasprodano </span>
+                  </td>
+
+                  <td>
+                    <button
+                      type="button"
+                      class="btn btn-outline edit-product"
+                      data-name="K-pop privjesak"
+                      data-category="Privjesci"
+                      data-price="6"
+                      data-stock="0"
+                    >
+                      <i data-lucide="pencil"></i>
+                      Uredi
+                    </button>
+                  </td>
+                </tr>
+
+                <!-- FOTOKARTICA -->
+                <tr>
+                  <td>
+                    <div class="admin-product">
+                      <img
+                        src="assets/images/photocard.jpg"
+                        alt="K-pop fotokartica"
+                      />
+                      <span>K-pop fotokartica</span>
+                    </div>
+                  </td>
+
+                  <td>Fotokartice</td>
+                  <td>5,00 KM</td>
+                  <td>20</td>
+
+                  <td>
+                    <span class="status status-available"> Na stanju </span>
+                  </td>
+
+                  <td>
+                    <button
+                      type="button"
+                      class="btn btn-outline edit-product"
+                      data-name="K-pop fotokartica"
+                      data-category="Fotokartice"
+                      data-price="5"
+                      data-stock="20"
+                    >
+                      <i data-lucide="pencil"></i>
+                      Uredi
+                    </button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- MODAL ZA DODAVANJE I UREĐIVANJE -->
+    <dialog
+      class="product-modal"
+      id="product-modal"
+      aria-labelledby="modal-title"
+    >
+      <div class="modal-heading">
+        <h2 id="modal-title">Dodaj proizvod</h2>
+
+        <button type="button" class="modal-close" aria-label="Zatvori">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+
+      <form id="product-form">
+        <div class="form-group">
+          <label for="product-name" class="form-label"> Naziv proizvoda </label>
+
+          <input
+            type="text"
+            id="product-name"
+            class="form-control"
+            placeholder="Unesi naziv proizvoda"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="product-category" class="form-label"> Kategorija </label>
+
+          <select id="product-category" class="form-control" required>
+            <option value="">Odaberi kategoriju</option>
+            <option>Cekeri</option>
+            <option>Narukvice</option>
+            <option>Privjesci</option>
+            <option>Fotokartice</option>
+            <option>Bedževi</option>
+            <option>Stikeri</option>
+          </select>
+        </div>
+
+        <div class="modal-form-grid">
+          <div class="form-group">
+            <label for="product-price" class="form-label"> Cijena (KM) </label>
+
+            <input
+              type="number"
+              id="product-price"
+              class="form-control"
+              min="0.01"
+              step="0.01"
+              placeholder="0.00"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="product-stock" class="form-label">
+              Količina na stanju
+            </label>
+
+            <input
+              type="number"
+              id="product-stock"
+              class="form-control"
+              min="0"
+              step="1"
+              placeholder="0"
+              required
+            />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="product-description" class="form-label">
+            Opis proizvoda
+          </label>
+
+          <textarea
+            id="product-description"
+            class="form-control"
+            placeholder="Unesi opis proizvoda..."
+          ></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="product-photo" class="form-label">
+            Glavna fotografija
+          </label>
+
+          <input
+            type="file"
+            id="product-photo"
+            class="form-control"
+            accept="image/*"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="product-hover-photo" class="form-label">
+            Fotografija proizvoda u upotrebi
+          </label>
+
+          <input
+            type="file"
+            id="product-hover-photo"
+            class="form-control"
+            accept="image/*"
+          />
+        </div>
+
+        <div class="modal-actions">
+          <button type="button" class="btn btn-outline modal-cancel">
+            Odustani
+          </button>
+
+          <button type="submit" class="btn btn-primary">
+            Sačuvaj proizvod
+          </button>
+        </div>
+      </form>
+    </dialog>
+
+    <!-- FOOTER -->
+    <footer class="admin-footer">
+      <p>© 2026 Kpopolis | Administracija</p>
+    </footer>
+
+    <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+    <script src="js/main.js"></script>
+
+    <script>
+      const modal = document.getElementById("product-modal");
+      const form = document.getElementById("product-form");
+      const title = document.getElementById("modal-title");
+
+      // Otvaranje forme za novi proizvod
+      document
+        .getElementById("add-product")
+        .addEventListener("click", function () {
+          form.reset();
+          title.textContent = "Dodaj proizvod";
+          modal.showModal();
+        });
+
+      // Otvaranje forme za uređivanje
+      document.querySelectorAll(".edit-product").forEach(function (button) {
+        button.addEventListener("click", function () {
+          form.reset();
+
+          title.textContent = "Uredi proizvod";
+
+          document.getElementById("product-name").value = button.dataset.name;
+
+          document.getElementById("product-category").value =
+            button.dataset.category;
+
+          document.getElementById("product-price").value = button.dataset.price;
+
+          document.getElementById("product-stock").value = button.dataset.stock;
+
+          modal.showModal();
+        });
+      });
+
+      // Zatvaranje modala
+      document
+        .querySelectorAll(".modal-close, .modal-cancel")
+        .forEach(function (button) {
+          button.addEventListener("click", function () {
+            modal.close();
+          });
+        });
+
+      // Simulacija čuvanja
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        modal.close();
+
+        document.getElementById("admin-feedback").textContent =
+          "Demonstracija završena. Izmjene nisu trajno sačuvane.";
+      });
+    </script>
+  </body>
+</html>

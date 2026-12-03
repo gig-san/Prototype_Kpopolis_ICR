@@ -1,25 +1,315 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="bs">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kpopolis | Product Details</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/product-details.css">
-</head>
-<body>
-    <header>
-        <!-- TODO: Logo i zajednička navigacija -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Kpopolis | K-pop ceker</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/product-details.css" />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <div class="container header-top">
+        <a href="index.html" class="brand">
+          <img src="assets/images/logo.png" alt="Kpopolis logo" />
+          <span>Kpopolis</span>
+        </a>
+
+        <form class="header-search" action="index.html" method="get">
+          <input
+            type="search"
+            name="search"
+            class="form-control"
+            aria-label="Pretraži proizvode"
+            placeholder="Pronađi svoj sljedeći favorit..."
+          />
+
+          <button type="submit" class="search-button" aria-label="Pretraži">
+            <i data-lucide="search"></i>
+          </button>
+        </form>
+
+        <div class="header-actions">
+          <a href="login.html">
+            <i data-lucide="user-round"></i>
+            <span>Moj profil</span>
+          </a>
+
+          <a href="cart.html">
+            <i data-lucide="shopping-bag"></i>
+            <span>Korpa</span>
+          </a>
+        </div>
+      </div>
+
+      <nav class="navbar" aria-label="Glavna navigacija">
+        <div class="container nav-links">
+          <a href="index.html"> Proizvodi </a>
+          <a href="custom-order.html"> Personalizovane narudžbe </a>
+          <a href="faq.html">Česta pitanja</a>
+          <a href="about.html"> O nama </a>
+        </div>
+      </nav>
     </header>
 
     <main>
-        <!-- TODO: Sadržaj stranice Product Details -->
+      <section class="section">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Putanja stranice">
+            <a href="index.html">Proizvodi</a>
+            <i data-lucide="chevron-right"></i>
+            <span>Cekeri</span>
+            <i data-lucide="chevron-right"></i>
+            <span aria-current="page">K-pop ceker</span>
+          </nav>
+
+          <div class="product-details-layout">
+            <!-- GALERIJA FOTOGRAFIJA -->
+            <section class="product-gallery" aria-label="Fotografije proizvoda">
+              <input
+                type="radio"
+                name="gallery"
+                id="photo-one"
+                class="gallery-radio"
+                aria-label="Glavna fotografija"
+                checked
+              />
+
+              <input
+                type="radio"
+                name="gallery"
+                id="photo-two"
+                class="gallery-radio"
+                aria-label="Fotografija u upotrebi"
+              />
+
+              <div class="gallery-main">
+                <img
+                  src="assets/images/tote-bag.jpg"
+                  class="gallery-image first-image"
+                  alt="K-pop ceker"
+                />
+
+                <img
+                  src="assets/images/tote-bag-hover.jpg"
+                  class="gallery-image second-image"
+                  alt="K-pop ceker u upotrebi"
+                />
+              </div>
+
+              <div class="gallery-thumbnails">
+                <label for="photo-one" class="thumbnail">
+                  <img
+                    src="assets/images/tote-bag.jpg"
+                    alt="Glavna fotografija"
+                  />
+                </label>
+
+                <label for="photo-two" class="thumbnail">
+                  <img
+                    src="assets/images/tote-bag-hover.jpg"
+                    alt="Fotografija u upotrebi"
+                  />
+                </label>
+              </div>
+            </section>
+
+            <!-- INFORMACIJE O PROIZVODU -->
+            <section class="product-details-info">
+              <span class="status status-new"> Novo u ponudi </span>
+
+              <h1>K-pop ceker</h1>
+
+              <p class="details-price">15,00 KM</p>
+
+              <p class="details-description">
+                Tvoj novi saputnik za svaki dan. Ponesi svoje omiljene stvari i
+                malo K-pop ljubavi gdje god ideš. ♡
+              </p>
+
+              <div class="product-availability">
+                <span class="status status-available">
+                  <i data-lucide="check-circle"></i>
+                  Dostupno na stanju
+                </span>
+              </div>
+
+              <hr class="details-divider" />
+
+              <!-- Količina -->
+              <div class="quantity-group">
+                <label for="quantity" class="form-label"> Količina </label>
+
+                <input
+                  type="number"
+                  id="quantity"
+                  class="form-control quantity-input"
+                  min="1"
+                  max="12"
+                  value="1"
+                />
+              </div>
+
+              <!-- Dodavanje u korpu -->
+              <a href="cart.html" class="btn btn-primary add-to-cart">
+                <i data-lucide="shopping-bag"></i>
+                Dodaj u korpu
+              </a>
+
+              <hr class="details-divider" />
+
+              <!-- Dodatne informacije -->
+              <div class="product-benefits">
+                <div class="product-benefit">
+                  <i data-lucide="truck"></i>
+                  <span>Dostava u BiH i Crnu Goru</span>
+                </div>
+
+                <div class="product-benefit">
+                  <i data-lucide="heart"></i>
+                  <span>Stvoreno za fanove, s ljubavlju.</span>
+                </div>
+
+                <div class="product-benefit">
+                  <i data-lucide="gift"></i>
+                  <span>Idealan poklon za K-pop fanove</span>
+                </div>
+              </div>
+            </section>
+          </div>
+
+          <!-- DODATNI DETALJI -->
+          <section class="additional-details">
+            <details class="details-accordion">
+              <summary>
+                Detalji proizvoda
+                <i data-lucide="chevron-down"></i>
+              </summary>
+
+              <div class="accordion-content">
+                <p>
+                  Praktičan platneni ceker za svakodnevnu upotrebu, inspirisan
+                  K-pop kulturom.
+                </p>
+
+                <ul>
+                  <li>Materijal: pamuk</li>
+                  <li>Dimenzije: 38 × 42 cm</li>
+                  <li>Višekratna upotreba</li>
+                  <li>Lagan i jednostavan za održavanje</li>
+                </ul>
+              </div>
+            </details>
+
+            <details class="details-accordion">
+              <summary>
+                Održavanje proizvoda
+                <i data-lucide="chevron-down"></i>
+              </summary>
+
+              <div class="accordion-content">
+                <p>
+                  Preporučuje se ručno pranje u hladnoj vodi i prirodno sušenje.
+                </p>
+              </div>
+            </details>
+
+            <details class="details-accordion">
+              <summary>
+                Dostava i plaćanje
+                <i data-lucide="chevron-down"></i>
+              </summary>
+
+              <div class="accordion-content">
+                <p>
+                  Dostava se vrši brzom poštom na području Bosne i Hercegovine i
+                  Crne Gore.
+                </p>
+
+                <p>
+                  Informacije o troškovima dostave i načinu plaćanja prikazuju
+                  se prilikom završetka narudžbe.
+                </p>
+              </div>
+            </details>
+          </section>
+
+          <a href="index.html" class="btn btn-outline back-to-shop">
+            <i data-lucide="arrow-left"></i>
+            Nastavi istraživati
+          </a>
+        </div>
+      </section>
     </main>
 
-    <footer>
-        <!-- TODO: Zajednički footer -->
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-content">
+        <div class="footer-column">
+          <a href="index.html" class="brand">
+            <img src="assets/images/logo.png" alt="Kpopolis logo" />
+            <span>Kpopolis</span>
+          </a>
+
+          <h3>Malo mercha, puno ljubavi.</h3>
+
+          <p>
+            Za one koji imaju omiljenu pjesmu za svako raspoloženje i nikad
+            dovoljno fotokartica.
+          </p>
+        </div>
+
+        <div class="footer-column">
+          <h3>Pronađi svoj put!</h3>
+
+          <a href="index.html">Proizvodi</a>
+          <a href="custom-order.html">Personalizovane narudžbe</a>
+          <a href="about.html">O nama</a>
+          <a href="login.html">Moj profil</a>
+          <a href="cart.html">Korpa</a>
+        </div>
+
+        <div class="footer-column">
+          <h3>Tu smo za tebe!</h3>
+
+          <p class="footer-info">
+            <i data-lucide="map-pin"></i>
+            Iz Sarajeva, s ljubavlju.
+          </p>
+
+          <p class="footer-info">
+            <i data-lucide="truck"></i>
+            Dostava u BiH i Crnu Goru
+          </p>
+
+          <h3 class="social-title">Vidimo se na feedu!</h3>
+
+          <div class="social-links">
+            <a href="#" aria-label="Instagram">
+              <i data-lucide="instagram"></i>
+            </a>
+
+            <a href="#" aria-label="Facebook">
+              <i data-lucide="facebook"></i>
+            </a>
+
+            <a href="#" aria-label="TikTok">
+              <i data-lucide="music-2"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>© 2026 Kpopolis Stvoreno za fanove, s ljubavlju. ♡</p>
+      </div>
     </footer>
 
+    <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
     <script src="js/main.js"></script>
-</body>
+  </body>
 </html>

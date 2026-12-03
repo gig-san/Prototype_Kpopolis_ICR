@@ -1,0 +1,138 @@
+.about-hero {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  align-items: center;
+  gap: var(--spacing-xl);
+
+  background-color: var(--color-secondary);
+  border-radius: var(--radius-large);
+  padding: var(--spacing-3xl);
+}
+
+.about-tag {
+  display: inline-block;
+  background-color: var(--color-background);
+  border-radius: var(--radius-full);
+
+  padding: 6px 14px;
+  margin-bottom: var(--spacing-lg);
+
+  font-size: var(--font-size-small);
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.about-hero h1 {
+  font-size: 48px;
+  margin-bottom: var(--spacing-lg);
+}
+
+.about-hero p {
+  max-width: 520px;
+  line-height: 1.8;
+  margin-bottom: var(--spacing-xl);
+}
+
+.about-hero-visual {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 280px;
+}
+
+.about-hero-visual img {
+  width: 250px;
+  height: 250px;
+  object-fit: contain;
+}
+
+.about-star {
+  position: absolute;
+  line-height: 1;
+}
+
+.star-one {
+  top: 0;
+  left: 0;
+  font-size: 70px;
+  color: var(--color-primary);
+}
+
+.star-two {
+  bottom: 0;
+  right: 0;
+  font-size: 70px;
+}
+
+.star-three {
+  top: 0;
+  right: 0;
+  font-size: 48px;
+  color: white;
+}
+
+.about-story {
+  max-width: 760px;
+  margin: var(--spacing-3xl) auto;
+  text-align: center;
+}
+
+.about-eyebrow {
+  display: inline-block;
+  font-size: var(--font-size-small);
+  font-weight: 600;
+  letter-spacing: 2px;
+  margin-bottom: var(--spacing-sm);
+}
+
+.about-story h2 {
+  margin-bottom: var(--spacing-lg);
+}
+
+.about-story p {
+  line-height: 1.9;
+  margin-bottom: var(--spacing-md);
+}
+
+.about-social {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-lg);
+
+  margin-top: var(--spacing-3xl);
+  padding: var(--spacing-2xl);
+
+  background-color: var(--color-accent);
+  border-radius: var(--radius-large);
+  text-align: center;
+}
+
+.about-social p {
+  max-width: 500px;
+}
+
+@media (max-width: 768px) {
+  .about-hero {
+    grid-template-columns: 1fr;
+    padding: var(--spacing-xl);
+  }
+
+  .about-hero h1 {
+    font-size: var(--font-size-title);
+  }
+
+  .about-hero-visual {
+    min-height: 200px;
+  }
+
+  .about-hero-visual img {
+    width: 160px;
+    height: 160px;
+  }
+
+  .about-social {
+    padding: var(--spacing-lg);
+  }
+}

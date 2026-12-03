@@ -1,25 +1,447 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="bs">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kpopolis | Custom Order</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/custom-order.css">
-</head>
-<body>
-    <header>
-        <!-- TODO: Logo i zajednička navigacija -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Kpopolis | Personalizovane narudžbe</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/custom-order.css" />
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="container header-top">
+        <a href="index.html" class="brand">
+          <img src="assets/images/logo.png" alt="Kpopolis logo" />
+          <span>Kpopolis</span>
+        </a>
+
+        <form class="header-search" action="index.html" method="get">
+          <input
+            type="search"
+            name="search"
+            class="form-control"
+            aria-label="Pretraži proizvode"
+            placeholder="Pronađi svoj sljedeći favorit..."
+          />
+
+          <button type="submit" class="search-button" aria-label="Pretraži">
+            <i data-lucide="search"></i>
+          </button>
+        </form>
+
+        <div class="header-actions">
+          <a href="login.html">
+            <i data-lucide="user-round"></i>
+            <span>Moj profil</span>
+          </a>
+
+          <a href="cart.html">
+            <i data-lucide="shopping-bag"></i>
+            <span>Korpa</span>
+          </a>
+        </div>
+      </div>
+
+      <nav class="navbar" aria-label="Glavna navigacija">
+        <div class="container nav-links">
+          <a href="index.html">Proizvodi</a>
+          <a href="custom-order.html" aria-current="page"
+            >Personalizovane narudžbe</a
+          >
+          <a href="faq.html">Česta pitanja</a>
+          <a href="about.html">O nama</a>
+        </div>
+      </nav>
     </header>
 
     <main>
-        <!-- TODO: Sadržaj stranice Custom Order -->
+      <section class="section">
+        <div class="container">
+          <div class="custom-banner">
+            <div class="custom-banner-content">
+              <span class="custom-tag"> STVORENO SAMO ZA VAS ♡ </span>
+              <h1>Tvoja ideja, naša magija! ✧</h1>
+              <p>
+                Ne pronalaziš baš ono što želiš? Kreiraj nešto što je samo
+                tvoje. Mi ćemo se pobrinuti za ostalo!
+              </p>
+            </div>
+            <div class="custom-banner-decoration" aria-hidden="true">
+              <span>✦</span>
+              <span>♡</span>
+              <span>✧</span>
+            </div>
+          </div>
+          <div id="request-sent" class="custom-confirmation" role="status">
+            <i data-lucide="check-circle"></i>
+
+            <div>
+              <h3>Yay! Tvoja ideja je spremna za magiju!</h3>
+
+              <p>
+                U stvarnoj aplikaciji javili bismo ti se s prijedlogom dizajna i
+                cijenom.
+              </p>
+
+              <p>Ovo je demonstracijska potvrda zahtjeva.</p>
+
+              <a href="index.html" class="btn btn-outline"> Nazad u katalog </a>
+            </div>
+          </div>
+
+          <div class="custom-layout">
+            <section class="custom-form-card">
+              <h2>Kreiraj svoj merch</h2>
+
+              <p class="custom-description">
+                Ispričaj nam svoju ideju, a mi ćemo je pretvoriti u nešto
+                posebno.
+              </p>
+
+              <form
+                action="custom-order.html#request-sent"
+                method="get"
+                novalidate
+              >
+                <fieldset class="product-type-fieldset">
+                  <legend class="form-label">Koji proizvod želiš?</legend>
+
+                  <div class="product-type-grid">
+                    <label class="product-type">
+                      <input
+                        type="radio"
+                        name="product-type"
+                        value="tote-bag"
+                        checked
+                      />
+
+                      <i data-lucide="shopping-bag"></i>
+                      <span>Ceker</span>
+                    </label>
+
+                    <label class="product-type">
+                      <input
+                        type="radio"
+                        name="product-type"
+                        value="bracelet"
+                      />
+
+                      <i data-lucide="circle-dot"></i>
+                      <span>Narukvica</span>
+                    </label>
+
+                    <label class="product-type">
+                      <input
+                        type="radio"
+                        name="product-type"
+                        value="keychain"
+                      />
+
+                      <i data-lucide="key-round"></i>
+                      <span>Privjesak</span>
+                    </label>
+
+                    <label class="product-type">
+                      <input
+                        type="radio"
+                        name="product-type"
+                        value="photocard"
+                      />
+
+                      <i data-lucide="images"></i>
+                      <span>Fotokartice</span>
+                    </label>
+
+                    <label class="product-type">
+                      <input type="radio" name="product-type" value="badge" />
+
+                      <i data-lucide="badge"></i>
+                      <span>Bedževi</span>
+                    </label>
+
+                    <label class="product-type">
+                      <input
+                        type="radio"
+                        name="product-type"
+                        value="stickers"
+                      />
+
+                      <i data-lucide="star"></i>
+                      <span>Stikeri</span>
+                    </label>
+
+                    <label class="product-type">
+                      <input
+                        type="radio"
+                        name="product-type"
+                        value="photocard-holder"
+                      />
+
+                      <i data-lucide="image"></i>
+                      <span>Držač za fotokartice</span>
+                    </label>
+
+                    <label class="product-type">
+                      <input type="radio" name="product-type" value="other" />
+
+                      <i data-lucide="sparkles"></i>
+                      <span>Nešto drugo</span>
+                    </label>
+                  </div>
+                </fieldset>
+
+                <div class="form-group">
+                  <label for="artist" class="form-label">
+                    Omiljeni izvođač ili grupa
+                  </label>
+
+                  <input
+                    type="text"
+                    id="artist"
+                    class="form-control"
+                    placeholder="Npr. BTS, Stray Kids, TWICE..."
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="design" class="form-label">
+                    Opiši svoju ideju
+                  </label>
+
+                  <textarea
+                    id="design"
+                    class="form-control"
+                    placeholder="Koje boje, motive, tekst ili detalje želiš na svom proizvodu?"
+                    required
+                  ></textarea>
+
+                  <span class="form-hint">
+                    Što više detalja, to smo bliže tvom savršenom dizajnu!
+                  </span>
+                </div>
+
+                <div class="form-group">
+                  <label for="inspiration" class="form-label">
+                    Dodaj inspiraciju (opcionalno)
+                  </label>
+
+                  <div class="upload-area">
+                    <i data-lucide="image-plus"></i>
+
+                    <strong>Slika vrijedi hiljadu riječi!</strong>
+
+                    <p>Dodaj fotografije, skice ili primjere dizajna.</p>
+
+                    <input
+                      type="file"
+                      id="inspiration"
+                      class="form-control"
+                      accept="image/jpeg,image/png,image/webp"
+                      multiple
+                    />
+
+                    <span class="form-hint"> JPG, PNG ili WEBP </span>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="custom-quantity" class="form-label">
+                    Količina
+                  </label>
+
+                  <input
+                    type="number"
+                    id="custom-quantity"
+                    class="form-control custom-quantity"
+                    min="1"
+                    step="1"
+                    value="1"
+                  />
+                </div>
+
+                <div class="custom-contact">
+                  <h3>Kako da ti se javimo?</h3>
+
+                  <div class="form-group">
+                    <label for="customer-name" class="form-label"> Ime </label>
+
+                    <input
+                      type="text"
+                      id="customer-name"
+                      class="form-control"
+                      placeholder="Unesi svoje ime"
+                      required
+                    />
+                  </div>
+
+                  <div class="form-group">
+                    <label for="customer-email" class="form-label">
+                      E-mail
+                    </label>
+
+                    <input
+                      type="email"
+                      id="customer-email"
+                      class="form-control"
+                      placeholder="Unesi svoj e-mail"
+                      required
+                    />
+                  </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary custom-submit">
+                  <i data-lucide="send"></i>
+                  Pošalji svoju ideju ♡
+                </button>
+
+                <p class="custom-form-note">
+                  Slanje zahtjeva ne obavezuje te na kupovinu.
+                </p>
+
+                <p class="custom-form-note">
+                  Demonstracijska forma – ne unosi stvarne lične podatke niti
+                  privatne fotografije.
+                </p>
+              </form>
+            </section>
+
+            <aside class="custom-sidebar">
+              <h2>Kako to funkcioniše?</h2>
+
+              <div class="custom-steps">
+                <div class="custom-step">
+                  <div class="custom-step-number">1</div>
+
+                  <div>
+                    <h3>Tvoja ideja</h3>
+                    <p>
+                      Odaberi proizvod, opiši šta želiš i pošalji nam
+                      inspiraciju.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="custom-step">
+                  <div class="custom-step-number">2</div>
+
+                  <div>
+                    <h3>Dogovaramo detalje</h3>
+                    <p>
+                      Javljamo ti se s prijedlogom dizajna i cijenom proizvoda.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="custom-step">
+                  <div class="custom-step-number">3</div>
+
+                  <div>
+                    <h3>Stvaramo magiju</h3>
+                    <p>
+                      Nakon tvoje potvrde krećemo s izradom personalizovanog
+                      proizvoda.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="custom-step">
+                  <div class="custom-step-number">4</div>
+
+                  <div>
+                    <h3>Stiže tvoj merch!</h3>
+                    <p>Pakujemo tvoj proizvod i šaljemo ga na tvoju adresu.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="custom-price-info">
+                <i data-lucide="heart"></i>
+
+                <h3>Svaka ideja je posebna.</h3>
+
+                <p>
+                  Cijena zavisi od vrste proizvoda, složenosti dizajna i
+                  količine. Konačnu cijenu dogovaramo prije izrade.
+                </p>
+              </div>
+
+              <div class="custom-delivery">
+                <i data-lucide="truck"></i>
+
+                <span> Dostava u BiH i Crnu Goru. </span>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
     </main>
 
-    <footer>
-        <!-- TODO: Zajednički footer -->
+    <footer class="footer">
+      <div class="container footer-content">
+        <div class="footer-column">
+          <a href="index.html" class="brand">
+            <img src="assets/images/logo.png" alt="Kpopolis logo" />
+            <span>Kpopolis</span>
+          </a>
+
+          <h3>Malo mercha, puno ljubavi.</h3>
+
+          <p>
+            Za one koji imaju omiljenu pjesmu za svako raspoloženje i nikad
+            dovoljno fotokartica.
+          </p>
+        </div>
+
+        <div class="footer-column">
+          <h3>Pronađi svoj put!</h3>
+
+          <a href="index.html">Proizvodi</a>
+          <a href="custom-order.html">Personalizovane narudžbe</a>
+          <a href="about.html">O nama</a>
+          <a href="login.html">Moj profil</a>
+          <a href="cart.html">Korpa</a>
+        </div>
+
+        <div class="footer-column">
+          <h3>Tu smo za tebe!</h3>
+
+          <p class="footer-info">
+            <i data-lucide="map-pin"></i>
+            Iz Sarajeva, s ljubavlju.
+          </p>
+
+          <p class="footer-info">
+            <i data-lucide="truck"></i>
+            Dostava u BiH i Crnu Goru
+          </p>
+
+          <h3 class="social-title">Vidimo se na feedu!</h3>
+
+          <div class="social-links">
+            <a href="#" aria-label="Instagram">
+              <i data-lucide="instagram"></i>
+            </a>
+
+            <a href="#" aria-label="Facebook">
+              <i data-lucide="facebook"></i>
+            </a>
+
+            <a href="#" aria-label="TikTok">
+              <i data-lucide="music-2"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>© 2026 Kpopolis Stvoreno za fanove, s ljubavlju. ♡</p>
+      </div>
     </footer>
 
+    <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
     <script src="js/main.js"></script>
-</body>
+  </body>
 </html>

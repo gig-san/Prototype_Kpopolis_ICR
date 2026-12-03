@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="bs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Kpopolis | Prijava</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/auth.css" />
+  </head>
+
+  <body class="auth-page">
+    <header></header>
+
+    <main class="auth-main">
+      <div class="container auth-layout">
+        <!-- Dekorativni dio -->
+        <section class="auth-visual">
+          <img src="assets/images/logo.png" alt="" />
+
+          <h2>Tvoj Kpopolis</h2>
+
+          <p>
+            Omiljeni izvođači, mali pokloni i puno ljubavi na jednom mjestu.
+          </p>
+        </section>
+
+        <!-- Prijava -->
+        <section class="auth-content">
+          <div class="auth-form-wrapper">
+            <h1>Hej, opet si tu! ♡</h1>
+
+            <p class="auth-description">Prijavi se i pronađi svoje favorite.</p>
+
+            <form action="profile.html" novalidate>
+              <div class="form-group">
+                <label for="email" class="form-label"> E-mail </label>
+
+                <input
+                  type="email"
+                  id="email"
+                  class="form-control"
+                  placeholder="Unesi svoj e-mail"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="password" class="form-label"> Lozinka </label>
+
+                <div class="password-field">
+                  <input
+                    type="password"
+                    id="password"
+                    class="form-control"
+                    placeholder="Unesi lozinku"
+                    required
+                  />
+
+                  <button
+                    type="button"
+                    class="password-toggle"
+                    aria-label="Prikaži lozinku"
+                    aria-pressed="false"
+                  >
+                    <i data-lucide="eye"></i>
+                  </button>
+                </div>
+              </div>
+
+              <div class="auth-options">
+                <label class="remember-me">
+                  <input type="checkbox" />
+                  Zapamti me
+                </label>
+
+                <a href="#" class="auth-link"> Zaboravljena lozinka? </a>
+              </div>
+
+              <button type="submit" class="btn btn-primary auth-button">
+                Prijavi se
+              </button>
+            </form>
+
+            <p class="auth-switch">
+              Još nemaš račun?
+              <a href="register.html">Registruj se</a>
+            </p>
+
+            <a href="index.html" class="auth-back">
+              <i data-lucide="arrow-left"></i>
+              Nastavi kao gost
+            </a>
+
+            <!-- Privremeni pristup za prototip -->
+            <div class="demo-access">
+              <p>Demonstracijski pristup</p>
+
+              <a href="admin.html" class="btn btn-outline">
+                <i data-lucide="shield-check"></i>
+                Administratorski panel
+              </a>
+
+              <small>
+                Prijava je simulirana. Ne koristi stvarnu lozinku.
+              </small>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="auth-footer">
+      <p>© 2026 Kpopolis Malo mercha, puno ljubavi. ♡</p>
+    </footer>
+
+    <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+    <script src="js/main.js"></script>
+
+    <script>
+      const toggle = document.querySelector(".password-toggle");
+      const password = document.getElementById("password");
+
+      toggle.addEventListener("click", function () {
+        const isHidden = password.type === "password";
+
+        password.type = isHidden ? "text" : "password";
+
+        toggle.setAttribute(
+          "aria-label",
+          isHidden ? "Sakrij lozinku" : "Prikaži lozinku",
+        );
+
+        toggle.setAttribute("aria-pressed", String(isHidden));
+
+        toggle.innerHTML = isHidden
+          ? '<i data-lucide="eye-off"></i>'
+          : '<i data-lucide="eye"></i>';
+
+        if (window.lucide) lucide.createIcons();
+      });
+    </script>
+  </body>
+</html>

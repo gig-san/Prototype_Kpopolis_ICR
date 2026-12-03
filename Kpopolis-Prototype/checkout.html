@@ -1,25 +1,354 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="bs">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kpopolis | Checkout</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/checkout.css">
-</head>
-<body>
-    <header>
-        <!-- TODO: Logo i zajednička navigacija -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Kpopolis | Završetak narudžbe</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/checkout.css" />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="checkout-header">
+      <div class="container checkout-header-content">
+        <a href="index.html" class="brand">
+          <img src="assets/images/logo.png" alt="Kpopolis logo" />
+          <span>Kpopolis</span>
+        </a>
+
+        <a href="cart.html" class="checkout-back">
+          <i data-lucide="shopping-bag"></i>
+          Moja korpa
+        </a>
+      </div>
     </header>
 
     <main>
-        <!-- TODO: Sadržaj stranice Checkout -->
+      <section class="section">
+        <div class="container">
+          <!-- KORACI KUPOVINE -->
+          <div class="checkout-progress">
+            <div class="checkout-step completed">
+              <div class="step-circle">
+                <i data-lucide="check"></i>
+              </div>
+              <span>Korpa</span>
+            </div>
+
+            <div class="step-line"></div>
+
+            <div class="checkout-step active">
+              <div class="step-circle">2</div>
+              <span>Dostava i plaćanje</span>
+            </div>
+
+            <div class="step-line"></div>
+
+            <div class="checkout-step">
+              <div class="step-circle">3</div>
+              <span>Potvrda</span>
+            </div>
+          </div>
+
+          <!-- NASLOV -->
+          <div class="checkout-heading">
+            <h1>Još samo jedan korak! ♡</h1>
+            <p>Tvoji favoriti su skoro na putu do tebe.</p>
+          </div>
+
+          <!-- CHECKOUT FORMA -->
+          <form
+            action="order-confirmation.html"
+            class="checkout-layout"
+            novalidate
+          >
+            <div class="checkout-content">
+              <!-- KONTAKT PODACI -->
+              <section class="checkout-card">
+                <h2>
+                  <i data-lucide="user-round"></i>
+                  Kontakt podaci
+                </h2>
+
+                <p class="checkout-description">
+                  Nije potrebno imati račun za kupovinu.
+                </p>
+
+                <div class="checkout-form-grid">
+                  <div class="form-group">
+                    <label for="first-name" class="form-label"> Ime </label>
+                    <input
+                      type="text"
+                      id="first-name"
+                      class="form-control"
+                      placeholder="Unesi ime"
+                      required
+                    />
+                  </div>
+
+                  <div class="form-group">
+                    <label for="last-name" class="form-label"> Prezime </label>
+                    <input
+                      type="text"
+                      id="last-name"
+                      class="form-control"
+                      placeholder="Unesi prezime"
+                      required
+                    />
+                  </div>
+
+                  <div class="form-group">
+                    <label for="email" class="form-label"> E-mail </label>
+                    <input
+                      type="email"
+                      id="email"
+                      class="form-control"
+                      placeholder="primjer@email.com"
+                      required
+                    />
+                  </div>
+
+                  <div class="form-group">
+                    <label for="phone" class="form-label">
+                      Broj telefona
+                    </label>
+                    <input
+                      type="tel"
+                      id="phone"
+                      class="form-control"
+                      placeholder="Unesi broj telefona"
+                      required
+                    />
+                  </div>
+                </div>
+              </section>
+
+              <!-- ADRESA ZA DOSTAVU -->
+              <section class="checkout-card">
+                <h2>
+                  <i data-lucide="map-pin"></i>
+                  Adresa za dostavu
+                </h2>
+
+                <p class="checkout-description">
+                  Gdje šaljemo tvoje male favorite?
+                </p>
+
+                <div class="form-group">
+                  <label for="country" class="form-label"> Država </label>
+
+                  <select id="country" class="form-control">
+                    <option>Bosna i Hercegovina</option>
+                    <option>Crna Gora</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="street" class="form-label"> Ulica i broj </label>
+
+                  <input
+                    type="text"
+                    id="street"
+                    class="form-control"
+                    placeholder="Unesi ulicu i broj"
+                    required
+                  />
+                </div>
+
+                <div class="checkout-form-grid">
+                  <div class="form-group">
+                    <label for="city" class="form-label"> Grad </label>
+
+                    <input
+                      type="text"
+                      id="city"
+                      class="form-control"
+                      placeholder="Unesi grad"
+                      required
+                    />
+                  </div>
+
+                  <div class="form-group">
+                    <label for="postal-code" class="form-label">
+                      Poštanski broj
+                    </label>
+
+                    <input
+                      type="text"
+                      id="postal-code"
+                      class="form-control"
+                      placeholder="Unesi poštanski broj"
+                      required
+                    />
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="address-note" class="form-label">
+                    Dodatne informacije (opcionalno)
+                  </label>
+
+                  <textarea
+                    id="address-note"
+                    class="form-control"
+                    placeholder="Sprat, broj stana ili napomena za dostavu..."
+                  ></textarea>
+                </div>
+              </section>
+
+              <!-- NAČIN DOSTAVE -->
+              <section class="checkout-card">
+                <h2>
+                  <i data-lucide="truck"></i>
+                  Način dostave
+                </h2>
+
+                <label class="checkout-option">
+                  <input type="radio" name="delivery" value="courier" checked />
+
+                  <i data-lucide="package"></i>
+
+                  <div class="option-info">
+                    <strong>Brza pošta</strong>
+                    <p>Dostava na tvoju adresu.</p>
+                  </div>
+
+                  <strong>8,00 KM</strong>
+                </label>
+              </section>
+
+              <!-- NAČIN PLAĆANJA -->
+              <section class="checkout-card">
+                <h2>
+                  <i data-lucide="wallet"></i>
+                  Način plaćanja
+                </h2>
+
+                <label class="checkout-option">
+                  <input type="radio" name="payment" value="cash" checked />
+
+                  <i data-lucide="banknote"></i>
+
+                  <div class="option-info">
+                    <strong>Plaćanje pouzećem</strong>
+                    <p>Plaćaš prilikom preuzimanja paketa.</p>
+                  </div>
+                </label>
+              </section>
+
+              <!-- NAPOMENA -->
+              <section class="checkout-card">
+                <h2>
+                  <i data-lucide="message-square"></i>
+                  Imaš li posebnu želju?
+                </h2>
+
+                <p class="checkout-description">
+                  Ostavi nam napomenu uz narudžbu.
+                </p>
+
+                <div class="form-group">
+                  <label for="order-note" class="form-label">
+                    Napomena (opcionalno)
+                  </label>
+
+                  <textarea
+                    id="order-note"
+                    class="form-control"
+                    placeholder="Napiši nam nešto..."
+                  ></textarea>
+                </div>
+              </section>
+
+              <a href="cart.html" class="btn btn-outline back-to-cart">
+                <i data-lucide="arrow-left"></i>
+                Nazad u korpu
+              </a>
+            </div>
+
+            <!-- PREGLED NARUDŽBE -->
+            <aside class="checkout-summary">
+              <h2>Tvoja narudžba</h2>
+
+              <!-- PROIZVOD 1 -->
+              <div class="checkout-product">
+                <img src="assets/images/tote-bag.jpg" alt="K-pop ceker" />
+
+                <div class="checkout-product-info">
+                  <strong>K-pop ceker</strong>
+                  <p>Količina: 1</p>
+                </div>
+
+                <strong>15,00 KM</strong>
+              </div>
+
+              <!-- PROIZVOD 2 -->
+              <div class="checkout-product">
+                <img src="assets/images/brecelete.jpg" alt="K-pop narukvica" />
+
+                <div class="checkout-product-info">
+                  <strong>K-pop narukvica</strong>
+                  <p>Količina: 1</p>
+                </div>
+
+                <strong>8,00 KM</strong>
+              </div>
+
+              <!-- LOYALTY -->
+              <div class="checkout-loyalty">
+                <i data-lucide="gift"></i>
+
+                <p>Yay! Na ovu narudžbu ostvaruješ 10% loyalty popusta.</p>
+              </div>
+
+              <!-- OBRAČUN -->
+              <div class="checkout-totals">
+                <div class="checkout-total-row">
+                  <span>Međuzbir</span>
+                  <span>23,00 KM</span>
+                </div>
+
+                <div class="checkout-total-row discount">
+                  <span>Loyalty popust (10%)</span>
+                  <span>−2,30 KM</span>
+                </div>
+
+                <div class="checkout-total-row">
+                  <span>Dostava</span>
+                  <span>8,00 KM</span>
+                </div>
+              </div>
+
+              <div class="checkout-final-total">
+                <span>Ukupno za plaćanje</span>
+                <strong>28,70 KM</strong>
+              </div>
+
+              <button type="submit" class="btn btn-primary confirm-order">
+                <i data-lucide="check-circle"></i>
+                Potvrdi narudžbu
+              </button>
+
+              <p class="checkout-note">Plaćanje prilikom preuzimanja paketa.</p>
+
+              <p class="checkout-note">
+                Demonstracijska narudžba. Ne unosi stvarne lične podatke.
+              </p>
+            </aside>
+          </form>
+        </div>
+      </section>
     </main>
 
-    <footer>
-        <!-- TODO: Zajednički footer -->
+    <!-- FOOTER -->
+    <footer class="checkout-footer">
+      <p>© 2026 Kpopolis Stvoreno za fanove, s ljubavlju. ♡</p>
     </footer>
 
+    <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
     <script src="js/main.js"></script>
-</body>
+  </body>
 </html>

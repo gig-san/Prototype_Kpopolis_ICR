@@ -19,10 +19,6 @@
   gap: var(--spacing-md);
 }
 
-/* ========================================
-   PRODUCT IMAGES
-======================================== */
-
 .product-image {
   position: relative;
   display: block;
@@ -42,8 +38,6 @@
   object-position: center;
 }
 
-/* Hover photograph */
-
 .image-hover {
   position: absolute;
   inset: 0;
@@ -61,10 +55,6 @@
 .product-image:focus-visible .image-hover {
   opacity: 1;
 }
-
-/* ========================================
-   PRODUCT INFORMATION
-======================================== */
 
 .product-info {
   display: flex;
@@ -93,10 +83,6 @@
   width: 100%;
   margin-top: auto;
 }
-
-/* ========================================
-   RESPONSIVE DESIGN
-======================================== */
 
 @media (max-width: 1024px) {
   .product-grid {
