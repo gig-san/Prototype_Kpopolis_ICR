@@ -609,8 +609,6 @@ textarea.form-control {
     padding: 8px 16px;
   }
 
-  /* Footer */
-
   .footer-content {
     grid-template-columns: 1fr;
     gap: var(--spacing-xl);

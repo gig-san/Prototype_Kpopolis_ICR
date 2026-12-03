@@ -175,10 +175,6 @@
   outline-offset: 3px;
 }
 
-/* ========================================
-   FORM
-======================================== */
-
 .custom-form-card .form-group {
   margin-bottom: var(--spacing-lg);
 }
